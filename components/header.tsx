@@ -23,7 +23,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center">
             <Image
-              src="https://nictic.com/wp-content/uploads/2025/03/nictic-logo-1024x325.png"
+              src="/uploads/2025/03/nictic-logo-1024x325.png"
               alt="Nictic Logo"
               width={120}
               height={40}

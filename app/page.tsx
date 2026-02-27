@@ -13,21 +13,21 @@ export default function Home() {
       duration: '4 Days',
       activities: '5 Activities',
       price: '$299',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/sigiriya-1-819x1024.jpg',
+      image: '/uploads/2025/03/sigiriya-1-819x1024.jpg',
     },
     {
       title: 'Ella Highlands & Tea Trails',
       duration: '3 Days',
       activities: '4 Activities',
       price: '$249',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/Ella42-819x1024-1.jpg',
+      image: '/uploads/2025/03/Ella42-819x1024-1.jpg',
     },
     {
       title: 'Galle Southern Beaches',
       duration: '2 Days',
       activities: '3 Activities',
       price: '$199',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/459b211c4f0754febc97a7d118e2625c.jpg',
+      image: '/uploads/2025/03/459b211c4f0754febc97a7d118e2625c.jpg',
     },
   ]
 
@@ -56,7 +56,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative h-screen flex items-end">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/Buddha-statues-in-Colombo-Sri-Lanka-Tours-On-The-Go-Tours-286321455553253.jpg"
+            src="/uploads/2025/03/Buddha-statues-in-Colombo-Sri-Lanka-Tours-On-The-Go-Tours-286321455553253.jpg"
             alt="Sri Lanka Buddha Statues"
             fill
             className="object-cover"
@@ -140,7 +140,7 @@ export default function Home() {
         {/* CTA Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
+            src="/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
             alt="Dambulla Cave Temple"
             fill
             className="object-cover -z-10"
@@ -209,7 +209,7 @@ export default function Home() {
         {/* Contact CTA Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+            src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
             alt="Colombo"
             fill
             className="object-cover -z-10"

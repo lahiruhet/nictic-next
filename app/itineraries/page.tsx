@@ -13,7 +13,7 @@ export default function Itineraries() {
       duration: '4 Days',
       activities: '5 Activities',
       price: '$299',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/sigiriya-1-819x1024.jpg',
+      image: '/uploads/2025/03/sigiriya-1-819x1024.jpg',
       slug: 'sigiriya-dambulla'
     },
     {
@@ -21,7 +21,7 @@ export default function Itineraries() {
       duration: '3 Days',
       activities: '4 Activities',
       price: '$249',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/Ella42-819x1024-1.jpg',
+      image: '/uploads/2025/03/Ella42-819x1024-1.jpg',
       slug: 'ella-highlands'
     },
     {
@@ -29,7 +29,7 @@ export default function Itineraries() {
       duration: '2 Days',
       activities: '3 Activities',
       price: '$199',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/459b211c4f0754febc97a7d118e2625c.jpg',
+      image: '/uploads/2025/03/459b211c4f0754febc97a7d118e2625c.jpg',
       slug: 'galle-beaches'
     },
     {
@@ -37,7 +37,7 @@ export default function Itineraries() {
       duration: '2 Days',
       activities: '3 Activities',
       price: '$249',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/yala-819x1024.webp',
+      image: '/uploads/2025/03/yala-819x1024.webp',
       slug: 'yala-safari'
     },
     {
@@ -45,7 +45,7 @@ export default function Itineraries() {
       duration: '2 Days',
       activities: '4 Activities',
       price: '$179',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/kandy-819x1024.webp',
+      image: '/uploads/2025/03/kandy-819x1024.webp',
       slug: 'kandy-cultural'
     },
     {
@@ -53,7 +53,7 @@ export default function Itineraries() {
       duration: '3 Days',
       activities: '5 Activities',
       price: '$279',
-      image: 'https://nictic.com/wp-content/uploads/2025/03/trinco-819x1024.webp',
+      image: '/uploads/2025/03/trinco-819x1024.webp',
       slug: 'trincomalee-coastal'
     },
   ]
@@ -65,7 +65,7 @@ export default function Itineraries() {
         {/* Hero Section */}
         <section className="relative h-96 flex items-end">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+            src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
             alt="Tours"
             fill
             className="object-cover"
@@ -130,7 +130,7 @@ export default function Itineraries() {
         {/* CTA Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
+            src="/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
             alt="Dambulla"
             fill
             className="object-cover -z-10"

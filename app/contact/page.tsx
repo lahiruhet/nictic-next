@@ -30,7 +30,7 @@ export default function Contact() {
         {/* Hero Section */}
         <section className="relative h-96 flex items-end">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+            src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
             alt="Contact Us"
             fill
             className="object-cover"
@@ -67,7 +67,7 @@ export default function Contact() {
                 </p>
 
                 <Image
-                  src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+                  src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
                   alt="Contact"
                   width={400}
                   height={300}
@@ -226,7 +226,7 @@ export default function Contact() {
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <Image
-                src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+                src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
                 alt="We Are Here to Help"
                 width={400}
                 height={500}
@@ -340,7 +340,7 @@ export default function Contact() {
         {/* Final CTA Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
+            src="/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
             alt="Dambulla"
             fill
             className="object-cover -z-10"

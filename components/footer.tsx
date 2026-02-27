@@ -14,7 +14,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
             <div className="flex h-10 items-center justify-center">
               <Image
-                src="https://nictic.com/wp-content/uploads/2025/03/28holidays-logo-1024x292.png"
+                src="/uploads/2025/03/28holidays-logo-1024x292.png"
                 alt="28 Holidays"
                 width={120}
                 height={40}
@@ -23,7 +23,7 @@ export function Footer() {
             </div>
             <div className="flex h-10 items-center justify-center">
               <Image
-                src="https://nictic.com/wp-content/uploads/2025/03/vitanova.png"
+                src="/uploads/2025/03/vitanova.png"
                 alt="VitaNova"
                 width={120}
                 height={40}
@@ -49,7 +49,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
             <div>
               <Image
-                src="https://nictic.com/wp-content/uploads/2025/03/nictic-logo-1024x325.png"
+                src="/uploads/2025/03/nictic-logo-1024x325.png"
                 alt="Nictic"
                 width={120}
                 height={40}

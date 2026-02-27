@@ -14,7 +14,7 @@ export default function TourDetail() {
         {/* Hero Section */}
         <section className="relative h-96 flex items-end">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/Ella42-819x1024-1.jpg"
+            src="/uploads/2025/03/Ella42-819x1024-1.jpg"
             alt="Ella Tour"
             fill
             className="object-cover"
@@ -132,7 +132,7 @@ export default function TourDetail() {
                   <h3 className="text-lg font-medium text-gray-900 mb-6">Ready to embark on your next adventure?</h3>
                   
                   <Image
-                    src="https://nictic.com/wp-content/uploads/2025/03/Ella42-819x1024-1.jpg"
+                    src="/uploads/2025/03/Ella42-819x1024-1.jpg"
                     alt="Ella"
                     width={300}
                     height={400}
@@ -171,7 +171,7 @@ export default function TourDetail() {
         {/* Contact CTA */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+            src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
             alt="Colombo"
             fill
             className="object-cover -z-10"

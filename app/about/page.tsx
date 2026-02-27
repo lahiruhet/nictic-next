@@ -13,7 +13,7 @@ export default function About() {
         {/* Hero Section */}
         <section className="relative h-96 flex items-end">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/Buddha-statues-in-Colombo-Sri-Lanka-Tours-On-The-Go-Tours-286321455553253.jpg"
+            src="/uploads/2025/03/Buddha-statues-in-Colombo-Sri-Lanka-Tours-On-The-Go-Tours-286321455553253.jpg"
             alt="About Us"
             fill
             className="object-cover"
@@ -41,7 +41,7 @@ export default function About() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
               <div>
                 <Image
-                  src="https://nictic.com/wp-content/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
+                  src="/uploads/2025/03/photo-1546656495-fc83d8de15e5c-scaled-1.jpeg"
                   alt="Colombo"
                   width={400}
                   height={500}
@@ -132,7 +132,7 @@ export default function About() {
         {/* CTA Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           <Image
-            src="https://nictic.com/wp-content/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
+            src="/uploads/2025/03/shutterstock_Dambulla-Cave-Temple-1-788x537-1.webp"
             alt="Dambulla"
             fill
             className="object-cover -z-10"
